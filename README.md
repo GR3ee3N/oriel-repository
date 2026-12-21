@@ -1,36 +1,16 @@
 # Oriel repository
 
-| App | Server | Kodi add-on ID |
-| --- | --- | --- |
-| [Oriel](https://github.com/GR3ee3N/Oriel) | Plex | `script.oriel.oriel` |
-| [Dormer](https://github.com/GR3ee3N/Oriel) | Jellyfin 10.10 or later | `script.oriel.dormer` |
-| [Cupola](https://github.com/GR3ee3N/Oriel) | Silo | `script.oriel.cupola` |
-
-The repository add-on installs and updates the apps and their dependencies
-from their latest GitHub releases:
-
-| Dependency | Kodi add-on ID |
-| --- | --- |
-| [Oriel display](https://github.com/GR3ee3N/oriel-display) | `vfs.oriel.display` |
-| [Oriel framework](https://github.com/GR3ee3N/oriel-framework) | `script.module.oriel.framework` |
-| [Oriel WebKit](https://github.com/GR3ee3N/oriel-webkit) | `script.module.oriel.webkit` |
-
-## Status
+Kodi add-on repository for the [Oriel apps](https://github.com/GR3ee3N/Oriel),
+media server clients for CoreELEC 22 on Amlogic devices. It installs & updates
+them from their latest GitHub releases, along with the
+[Oriel display](https://github.com/GR3ee3N/oriel-display) add-on they need.
 
 > [!WARNING]
-> **Experimental software.** CoreELEC or Kodi updates can break it.
+> The apps are experimental & come without support. CoreELEC or Kodi updates
+> can break them.
 
-No support is provided.
-
-## Hardware
-
-Requires an Amlogic device with a Mali GPU running CoreELEC 22
-(Kodi 22, 64-bit). Tested on:
-
-- Ugoos AM9 Pro (S905X5M, Mali-G310)
-- Ugoos AM6B+ (S922X, Mali-G52)
-
-Other devices and CoreELEC versions have not been tested.
+The Oriel README lists the [apps & the servers they connect to](https://github.com/GR3ee3N/Oriel#readme)
+and the [tested devices](https://github.com/GR3ee3N/Oriel#hardware).
 
 ## Installation
 
@@ -40,5 +20,4 @@ Other devices and CoreELEC versions have not been tested.
 3. Go to **Add-ons → Install from zip file → Oriel** and select
    `repository.oriel.zip`.
 4. Go to **Add-ons → Install from repository → Oriel repository → Video add-ons**,
-   select **Oriel**, **Dormer** or **Cupola**, then **Install**. Kodi also
-   installs its dependencies.
+   pick an app and select **Install**.

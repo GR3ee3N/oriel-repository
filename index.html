@@ -10,28 +10,15 @@
   code { font-size: 0.95em; }
   a { color: var(--accent); }
   ol li { margin: 0.4rem 0; }
-  table { border-collapse: collapse; margin: 1rem 0; }
-  th, td { text-align: left; padding: 0.35rem 1.2rem 0.35rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
 </style>
 </head>
 <body>
 <h1>Oriel repository</h1>
-<table>
-  <tr><th>App</th><th>Server</th><th>Kodi add-on ID</th></tr>
-  <tr><td><a href="https://github.com/GR3ee3N/Oriel">Oriel</a></td><td>Plex</td><td><code>script.oriel.oriel</code></td></tr>
-  <tr><td><a href="https://github.com/GR3ee3N/Oriel">Dormer</a></td><td>Jellyfin 10.10 or later</td><td><code>script.oriel.dormer</code></td></tr>
-  <tr><td><a href="https://github.com/GR3ee3N/Oriel">Cupola</a></td><td>Silo</td><td><code>script.oriel.cupola</code></td></tr>
-</table>
-<p>The repository add-on installs and updates the apps and their dependencies from their
-latest GitHub releases:</p>
-<table>
-  <tr><th>Dependency</th><th>Kodi add-on ID</th></tr>
-  <tr><td><a href="https://github.com/GR3ee3N/oriel-display">Oriel display</a></td><td><code>vfs.oriel.display</code></td></tr>
-  <tr><td><a href="https://github.com/GR3ee3N/oriel-framework">Oriel framework</a></td><td><code>script.module.oriel.framework</code></td></tr>
-  <tr><td><a href="https://github.com/GR3ee3N/oriel-webkit">Oriel WebKit</a></td><td><code>script.module.oriel.webkit</code></td></tr>
-</table>
-<p>Oriel targets Amlogic devices with a Mali GPU running CoreELEC 22 (Kodi 22, 64-bit).
-It is highly experimental and provided without support. Use it at your own risk.</p>
+<p>Kodi add-on repository for the <a href="https://github.com/GR3ee3N/Oriel">Oriel apps</a>,
+media server clients for CoreELEC 22 on Amlogic devices with a Mali GPU.
+The <a href="https://github.com/GR3ee3N/Oriel#readme">README</a> lists the apps, the servers
+they connect to &amp; the tested devices.</p>
+<p>The apps are experimental &amp; come without support. CoreELEC or Kodi updates can break them.</p>
 <h2>Installation</h2>
 <ol>
   <li>In Kodi, enable <b>Settings → System → Add-ons → Unknown sources</b>.</li>
@@ -39,8 +26,8 @@ It is highly experimental and provided without support. Use it at your own risk.
     <code>https://gr3ee3n.github.io/oriel-repository/</code> and name it <b>Oriel</b>.</li>
   <li>Go to <b>Add-ons → Install from zip file → Oriel</b> and select
     <b>repository.oriel.zip</b>.</li>
-  <li>Go to <b>Add-ons → Install from repository → Oriel repository → Video add-ons</b>
-    and select <b>Oriel</b>, <b>Dormer</b> or <b>Cupola</b>.</li>
+  <li>Go to <b>Add-ons → Install from repository → Oriel repository → Video add-ons</b>,
+    pick an app and select <b>Install</b>.</li>
 </ol>
 <p>Repository add-on: <a href="repository.oriel.zip">repository.oriel.zip</a></p>
 </body>
